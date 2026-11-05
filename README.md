@@ -6,6 +6,10 @@ Calculate the average entry price of multiple purchases and the sell price neede
 
 This repository documents an existing tool on the CoinPop website. It contains usage instructions and calculation examples; the website's application source code is not included.
 
+![CoinPop average cost calculator showing two hypothetical purchases and the resulting cost basis and break-even price](assets/average-cost-example.jpg)
+
+*Actual tool screen with hypothetical inputs, checked on November 5, 2026.*
+
 ## What it does
 
 - Combine purchase prices, quantities, and buy fee rates.
