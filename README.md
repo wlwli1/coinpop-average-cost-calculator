@@ -1,12 +1,15 @@
-# CoinPop Average Cost & Break-Even Calculator
+> **Archived:** This documentation repository is archived and no longer updated.
+> For deterministic futures and average-entry formulas, see [`coinpopbit-futures-math`](https://github.com/wlwli1/coinpopbit-futures-math) ([PyPI](https://pypi.org/project/coinpopbit-futures-math/) · [npm](https://www.npmjs.com/package/coinpopbit-futures-math)) and the live [CoinPopBit Average Price Calculator](https://coinpopbit.com/crypto-average-price-calculator/).
+
+# CoinPopBit Average Cost & Break-Even Calculator
 
 Calculate the average entry price of multiple purchases and the sell price needed to cover the fees you enter.
 
-**[Open the calculator](https://coinpopbit.com/crypto-tools/#calculators/average)**
+**[Open the calculator](https://coinpopbit.com/crypto-average-price-calculator/)**
 
-This repository documents an existing tool on the CoinPop website. It contains usage instructions and calculation examples; the website's application source code is not included.
+This repository documents an existing tool on the CoinPopBit website. It contains usage instructions and calculation examples; the website's application source code is not included.
 
-![CoinPop average cost calculator showing two hypothetical purchases and the resulting cost basis and break-even price](assets/average-cost-example.jpg)
+![CoinPopBit average cost calculator showing two hypothetical purchases and the resulting cost basis and break-even price](assets/average-cost-example.jpg)
 
 *Actual tool screen with hypothetical inputs, checked on November 5, 2026.*
 
@@ -64,10 +67,10 @@ For the example, `100 * 1 * 1.001 + 80 * 2 * 1.001 = 260.26`. Divide by `3`, the
 - Use one currency and one asset throughout a calculation. USD and USDT are different assets.
 - Buy fees are modeled as an extra cost in the selected currency. If a fee was deducted from the acquired coin, use the actual received quantity and avoid counting the same cost twice.
 - Results exclude slippage, funding, borrowing interest, withdrawals, currency conversion, and taxes. Additional costs can change the actual break-even point.
-- This is a purchase-cost model, not a derivatives margin, liquidation, or tax accounting calculator. Results are approximate and do not guarantee execution or profit.
+- This is a purchase-cost model, not a derivatives margin, liquidation, or tax accounting calculator. Results are approximate estimates and do not guarantee execution or profit.
 
 ## Maintainer and disclosures
 
-Maintained by CoinPop, the publisher of [coinpopbit.com](https://coinpopbit.com/). For an issue, include the input values and expected result in a [GitHub issue](https://github.com/wlwli1/coinpop-average-cost-calculator/issues), or contact [support@coinpopbit.com](mailto:support@coinpopbit.com). Do not include account identifiers, API keys, or private trading records.
+Maintained by CoinPopBit, the publisher of [coinpopbit.com](https://coinpopbit.com/). For an issue, include the input values and expected result in a [GitHub issue](https://github.com/wlwli1/coinpop-average-cost-calculator/issues), or contact [contact@coinpopbit.com](mailto:contact@coinpopbit.com). Do not include account identifiers, API keys, or private trading records.
 
-CoinPop is an information publisher, not an exchange. This tool is for information and education, not investment advice. Some links on the CoinPop website are affiliate links; CoinPop may receive compensation for eligible registrations or trades. See the [editorial policy](https://coinpopbit.com/editorial-policy/) for the site's approach and disclosures.
+CoinPopBit is an information publisher, not an exchange. This tool is for information and education, not investment advice. Some links on the CoinPopBit website are partner links; CoinPopBit may receive compensation for eligible registrations or trades. See the [editorial policy](https://coinpopbit.com/editorial-policy/) for the site's approach and disclosures.
